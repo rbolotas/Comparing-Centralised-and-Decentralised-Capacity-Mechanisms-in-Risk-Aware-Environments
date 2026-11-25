@@ -1,0 +1,16 @@
+# Secrets and licence files
+*.lic
+config.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Julia
+Manifest.toml.bak
+
+# Local run output
+runs/
+*.log
