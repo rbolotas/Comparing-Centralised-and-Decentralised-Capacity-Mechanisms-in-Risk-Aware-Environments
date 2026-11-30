@@ -98,7 +98,7 @@ Generators:
     INV: 1250 # M€/GW (1,250,000 €/MW)
     n: 20
     F_cm: 1
-    # Notes: Simple cycle, older peaker plants in PPC portfolio
+    # Notes: Simple cycle, older peaker plants
 
   Peak: # Reservoir Hydro or Pumped Hydro Peaker (price-driven)
     #a: 0.02   # increase quadratic term to reflect ramping/startup penalties
